@@ -44,5 +44,9 @@ npm install
 npm start
 ```
 
+## 💡 What I learned
+- How authentication works end to end: bcrypt hashing on register, a JWT issued on login, a `verifyJWT` middleware for logged-in routes and a separate `admin` middleware for roles.
+- RTK Query handles caching and refetching that I would otherwise write by hand in every component.
+
 ---
 👩‍💻 Built by **Leah Levovitz** · [GitHub](https://github.com/leahlevovitz)
